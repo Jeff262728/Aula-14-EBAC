@@ -12,7 +12,7 @@ estilo-livre/
     └── style.css
 ```
 
-## Seções incluídas
+##  incluídas
 
 - **Home:** banner de destaque, apresentação da marca e botões de chamada para ação.
 - **Sobre Nós:** texto institucional, proposta da barbearia e números ilustrativos.
